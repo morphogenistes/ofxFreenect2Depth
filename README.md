@@ -26,3 +26,5 @@ See the first command line below (`brew install`), but it seems that only libusb
 
 It seems that only the static libusb for arm64 is required to make the ofxKinectV2 work.  
 A nice thing to do would be to create a fat static libusb that would work on amd64 and arm64.
+
+--> done and works, but still suffers from permission errors on sequoia, should be signed by a dev acount ?
