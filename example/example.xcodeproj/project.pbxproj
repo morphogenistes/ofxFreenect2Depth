@@ -1,0 +1,740 @@
+{
+	"_OFProjectGeneratorVersion": "0.103.0",
+	"archiveVersion": "1",
+	"classes": {},
+	"objectVersion": "54",
+	"objects": {
+		"01DB736D-0DDE-457C-B733-9F80D7BD8E90": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "poll_windows.h",
+			"sourceTree": "<group>"
+		},
+		"09F0B7B5-F754-4F6C-AAAE-B9093C0E2777": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "threads_windows.h",
+			"sourceTree": "<group>"
+		},
+		"15FDA778-BADA-4747-A504-662FBF78D2F0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "version_nano.h",
+			"sourceTree": "<group>"
+		},
+		"191CD6FA2847E21E0085CBB6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "text.plist.entitlements",
+			"path": "of.entitlements",
+			"sourceTree": "<group>"
+		},
+		"191EF70929D778A400F35F26": {
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "folder",
+			"name": "openFrameworks",
+			"path": "../../../libs/openFrameworks",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"19B789C429E5AB4A0082E9B8": {
+			"alwaysOutOfDate": "1",
+			"buildActionMask": "2147483647",
+			"files": [],
+			"inputFileListPaths": [],
+			"inputPaths": [],
+			"isa": "PBXShellScriptBuildPhase",
+			"outputFileListPaths": [],
+			"outputPaths": [],
+			"runOnlyForDeploymentPostprocessing": "0",
+			"shellPath": "/bin/sh",
+			"shellScript": "\"$OF_PATH/scripts/osx/xcode_project.sh\"\n",
+			"showEnvVarsInLog": "0"
+		},
+		"1DBF49A5-56F8-4C5D-AA7D-43426D0C9B7C": {
+			"children": [
+				"57099DED-A547-4142-A33D-A73A870E0236",
+				"4B0AC136-1634-41A2-80DD-A0B9E4ED2357",
+				"98C64674-5DE9-4C54-815F-3AE9CEE5D3E7",
+				"1ED6D485-77BC-4B21-B8CC-F1FEBFFD9F0C",
+				"4A495203-38B3-4BB8-A61F-DB07D37269ED",
+				"15FDA778-BADA-4747-A504-662FBF78D2F0"
+			],
+			"isa": "PBXGroup",
+			"name": "libusb",
+			"path": "libusb",
+			"sourceTree": "<group>"
+		},
+		"1DE3361D-847F-47D7-8FB7-99A3F185E49C": {
+			"children": [
+				"1DBF49A5-56F8-4C5D-AA7D-43426D0C9B7C"
+			],
+			"isa": "PBXGroup",
+			"name": "include",
+			"path": "include",
+			"sourceTree": "<group>"
+		},
+		"1ED6D485-77BC-4B21-B8CC-F1FEBFFD9F0C": {
+			"children": [
+				"D400976B-D113-47D5-B4F5-BEB2A8C6BC77",
+				"F6A6FBB0-F6E7-44DC-A2A3-27CD4082D0E6",
+				"704C24CE-E3E6-4EA0-B3D8-49923428E37C",
+				"01DB736D-0DDE-457C-B733-9F80D7BD8E90",
+				"7C1941AA-4FEA-4E08-BE23-F63CDC9E56E7",
+				"09F0B7B5-F754-4F6C-AAAE-B9093C0E2777",
+				"C042D1A0-3FF8-47EA-83A1-D4CD23DD49AD",
+				"21A6EC4E-F483-46CF-A328-C23A05575E5B",
+				"F0A5DA7F-55A2-45FF-8DBC-AAE543CAA51D"
+			],
+			"isa": "PBXGroup",
+			"name": "os",
+			"path": "os",
+			"sourceTree": "<group>"
+		},
+		"21A6EC4E-F483-46CF-A328-C23A05575E5B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "windows_common.h",
+			"sourceTree": "<group>"
+		},
+		"2E319A30-3374-4EC1-8E63-A414FDCF97A7": {
+			"children": [
+				"ECE3ABDA-C712-4B35-B1BC-66F4C9905EB7",
+				"33919AD6-503F-41DD-84F7-82ADCB6F63BC",
+				"87EFA384-AEC5-48B5-9C43-5396AB513BB5",
+				"ED7E7F43-3CBF-4DA0-BD85-80E2B9F783A7",
+				"50ACEF99-0AC4-4C12-8E59-0931856083D9",
+				"DA6D4624-A0DC-4DDC-B0D1-8E393D863508"
+			],
+			"isa": "PBXGroup",
+			"name": "Frameworks",
+			"path": "",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"31191B53-A107-4AFE-A3E7-9F930AA668C0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "logger.h",
+			"sourceTree": "<group>"
+		},
+		"31333735-C78F-4F4C-93E4-D6936C73370A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "registration.h",
+			"sourceTree": "<group>"
+		},
+		"32105FDC-E49F-4E83-888E-9FE551F974CF": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "export.h",
+			"sourceTree": "<group>"
+		},
+		"33919AD6-503F-41DD-84F7-82ADCB6F63BC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "wrapper.framework",
+			"name": "OpenCL.framework",
+			"path": "System/Library/Frameworks/OpenCL.framework",
+			"sourceTree": "SDKROOT"
+		},
+		"431C6753-4E44-4E4C-AD87-D12E699E4128": {
+			"fileRef": "ED7E7F43-3CBF-4DA0-BD85-80E2B9F783A7",
+			"isa": "PBXBuildFile"
+		},
+		"4A48987E-EFC5-4FF2-A4A6-44D69B7274F1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "packet_pipeline.h",
+			"sourceTree": "<group>"
+		},
+		"4A495203-38B3-4BB8-A61F-DB07D37269ED": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "version.h",
+			"sourceTree": "<group>"
+		},
+		"4B0AC136-1634-41A2-80DD-A0B9E4ED2357": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "libusb.h",
+			"sourceTree": "<group>"
+		},
+		"50ACEF99-0AC4-4C12-8E59-0931856083D9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "wrapper.framework",
+			"name": "VideoToolbox.framework",
+			"path": "System/Library/Frameworks/VideoToolbox.framework",
+			"sourceTree": "SDKROOT"
+		},
+		"57099DED-A547-4142-A33D-A73A870E0236": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "hotplug.h",
+			"sourceTree": "<group>"
+		},
+		"5F45A0D9-A1DF-49E1-9E59-EE637385ABA3": {
+			"fileRef": "50ACEF99-0AC4-4C12-8E59-0931856083D9",
+			"isa": "PBXBuildFile"
+		},
+		"608151E2-8D9A-4DA4-80D5-24CF5DA221CE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "frame_listener.hpp",
+			"sourceTree": "<group>"
+		},
+		"68D958FF-1F8A-4382-9027-E367396465BD": {
+			"children": [
+				"D47DCE4F-5CBD-48F5-91E5-81E0CD44873A",
+				"9CA637F1-77CA-4D3C-82C9-F284A22D2616"
+			],
+			"isa": "PBXGroup",
+			"name": "ofxFreenect2Depth",
+			"path": "ofxFreenect2Depth",
+			"sourceTree": "<group>"
+		},
+		"7013C823-CEE4-4A43-B112-D8D4B3E1CF57": {
+			"fileRef": "33919AD6-503F-41DD-84F7-82ADCB6F63BC",
+			"isa": "PBXBuildFile"
+		},
+		"704C24CE-E3E6-4EA0-B3D8-49923428E37C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "poll_posix.h",
+			"sourceTree": "<group>"
+		},
+		"7C1941AA-4FEA-4E08-BE23-F63CDC9E56E7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "threads_posix.h",
+			"sourceTree": "<group>"
+		},
+		"87EFA384-AEC5-48B5-9C43-5396AB513BB5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "wrapper.framework",
+			"name": "CoreVideo.framework",
+			"path": "System/Library/Frameworks/CoreVideo.framework",
+			"sourceTree": "SDKROOT"
+		},
+		"98C64674-5DE9-4C54-815F-3AE9CEE5D3E7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "libusbi.h",
+			"sourceTree": "<group>"
+		},
+		"9CA637F1-77CA-4D3C-82C9-F284A22D2616": {
+			"children": [
+				"C416F0B7-000F-415A-A8E4-A488B8FA32BD",
+				"A68A092D-A407-4125-AB1B-6A1018370026"
+			],
+			"isa": "PBXGroup",
+			"name": "src",
+			"path": "src",
+			"sourceTree": "<group>"
+		},
+		"A1FA2C87-5FAC-4A8B-9945-92FB1DFD2CC3": {
+			"fileRef": "ECE3ABDA-C712-4B35-B1BC-66F4C9905EB7",
+			"isa": "PBXBuildFile"
+		},
+		"A2049A10-57AE-4ED8-BEDF-0A57836E30CE": {
+			"children": [
+				"CAE114A9-AF0D-430F-9971-4A15432ABC55",
+				"B933BD5D-EBF6-4E13-8812-F2CD4C121798",
+				"32105FDC-E49F-4E83-888E-9FE551F974CF",
+				"608151E2-8D9A-4DA4-80D5-24CF5DA221CE",
+				"BAEEB82C-FDCC-4356-92E4-79F95E4CE093",
+				"C5699A5C-8742-4929-9FA7-6087BC3E0D5D",
+				"F9961273-F8EF-4BA4-869E-D4E5D3DB331B",
+				"31191B53-A107-4AFE-A3E7-9F930AA668C0",
+				"4A48987E-EFC5-4FF2-A4A6-44D69B7274F1",
+				"31333735-C78F-4F4C-93E4-D6936C73370A"
+			],
+			"isa": "PBXGroup",
+			"name": "libfreenect2",
+			"path": "libfreenect2",
+			"sourceTree": "<group>"
+		},
+		"A68A092D-A407-4125-AB1B-6A1018370026": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxFreenect2Depth.h",
+			"sourceTree": "<group>"
+		},
+		"B4D6C2C4-A4C7-428E-ADD3-2D75CACF0A65": {
+			"fileRef": "C416F0B7-000F-415A-A8E4-A488B8FA32BD",
+			"isa": "PBXBuildFile"
+		},
+		"B8F3DA52-1189-4005-AE12-9AD12AB3D560": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "folder",
+			"name": "data",
+			"path": "bin/data",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"B933BD5D-EBF6-4E13-8812-F2CD4C121798": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "config.h",
+			"sourceTree": "<group>"
+		},
+		"BAEEB82C-FDCC-4356-92E4-79F95E4CE093": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "frame_listener_impl.h",
+			"sourceTree": "<group>"
+		},
+		"BB4B014C10F69532006C3DED": {
+			"children": [
+				"68D958FF-1F8A-4382-9027-E367396465BD"
+			],
+			"isa": "PBXGroup",
+			"name": "addons",
+			"path": "../../../addons",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"BE5759D4-101F-455A-8F9F-880AAD3DEDB0": {
+			"children": [
+				"A2049A10-57AE-4ED8-BEDF-0A57836E30CE"
+			],
+			"isa": "PBXGroup",
+			"name": "include",
+			"path": "include",
+			"sourceTree": "<group>"
+		},
+		"C042D1A0-3FF8-47EA-83A1-D4CD23DD49AD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "wince_usb.h",
+			"sourceTree": "<group>"
+		},
+		"C2B417C9-5D3C-4685-B4A1-3609CF46C9CD": {
+			"fileRef": "87EFA384-AEC5-48B5-9C43-5396AB513BB5",
+			"isa": "PBXBuildFile"
+		},
+		"C416F0B7-000F-415A-A8E4-A488B8FA32BD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxFreenect2Depth.cpp",
+			"sourceTree": "<group>"
+		},
+		"C5699A5C-8742-4929-9FA7-6087BC3E0D5D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "led_settings.h",
+			"sourceTree": "<group>"
+		},
+		"CA479E13-F675-42FB-875D-AFA9493D9CD5": {
+			"fileRef": "DA6D4624-A0DC-4DDC-B0D1-8E393D863508",
+			"isa": "PBXBuildFile"
+		},
+		"CAE114A9-AF0D-430F-9971-4A15432ABC55": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "color_settings.h",
+			"sourceTree": "<group>"
+		},
+		"D400976B-D113-47D5-B4F5-BEB2A8C6BC77": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "darwin_usb.h",
+			"sourceTree": "<group>"
+		},
+		"D47DCE4F-5CBD-48F5-91E5-81E0CD44873A": {
+			"children": [
+				"E93930AB-F9C3-4DFA-9FF5-EA5AA598D44B",
+				"DE2B6D80-791E-4C3E-8E70-509DB790D1EA"
+			],
+			"isa": "PBXGroup",
+			"name": "libs",
+			"path": "libs",
+			"sourceTree": "<group>"
+		},
+		"DA6D4624-A0DC-4DDC-B0D1-8E393D863508": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "wrapper.framework",
+			"name": "IOKit.framework",
+			"path": "System/Library/Frameworks/IOKit.framework",
+			"sourceTree": "SDKROOT"
+		},
+		"DE2B6D80-791E-4C3E-8E70-509DB790D1EA": {
+			"children": [
+				"1DE3361D-847F-47D7-8FB7-99A3F185E49C"
+			],
+			"isa": "PBXGroup",
+			"name": "libusb",
+			"path": "libusb",
+			"sourceTree": "<group>"
+		},
+		"E42962A92163ECCD00A6A9E2": {
+			"alwaysOutOfDate": "1",
+			"buildActionMask": "2147483647",
+			"files": [],
+			"inputPaths": [],
+			"isa": "PBXShellScriptBuildPhase",
+			"name": "Run Script — Compile OF",
+			"outputPaths": [],
+			"runOnlyForDeploymentPostprocessing": "0",
+			"shellPath": "/bin/sh",
+			"shellScript": "$OF_CORE_BUILD_COMMAND\n",
+			"showEnvVarsInLog": "0"
+		},
+		"E4A5B60F29BAAAE400C2D356": {
+			"buildActionMask": "2147483647",
+			"dstPath": "",
+			"dstSubfolderSpec": "6",
+			"files": [],
+			"isa": "PBXCopyFilesBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4B69B4A0A3A1720003C02F2": {
+			"children": [
+				"191CD6FA2847E21E0085CBB6",
+				"E4B6FCAD0C3E899E008CF71C",
+				"E4EB6923138AFD0F00A09F29",
+				"E4B69E1C0A3A1BDC003C02F2",
+				"191EF70929D778A400F35F26",
+				"BB4B014C10F69532006C3DED",
+				"E4B69B5B0A3A1756003C02F2",
+				"2E319A30-3374-4EC1-8E63-A414FDCF97A7",
+				"B8F3DA52-1189-4005-AE12-9AD12AB3D560"
+			],
+			"isa": "PBXGroup",
+			"sourceTree": "<group>"
+		},
+		"E4B69B4C0A3A1720003C02F2": {
+			"attributes": {
+				"BuildIndependentTargetsInParallel": "YES",
+				"LastUpgradeCheck": "1540"
+			},
+			"buildConfigurationList": "E4B69B4D0A3A1720003C02F2",
+			"compatibilityVersion": "Xcode 3.2",
+			"developmentRegion": "en",
+			"hasScannedForEncodings": "0",
+			"isa": "PBXProject",
+			"knownRegions": [
+				"en",
+				"Base"
+			],
+			"mainGroup": "E4B69B4A0A3A1720003C02F2",
+			"productRefGroup": "E4B69B4A0A3A1720003C02F2",
+			"projectDirPath": "",
+			"projectRoot": "",
+			"targets": [
+				"E4B69B5A0A3A1756003C02F2"
+			]
+		},
+		"E4B69B4D0A3A1720003C02F2": {
+			"buildConfigurations": [
+				"E4B69B4E0A3A1720003C02F2",
+				"E4B69B4F0A3A1720003C02F2"
+			],
+			"defaultConfigurationIsVisible": "0",
+			"defaultConfigurationName": "Release",
+			"isa": "XCConfigurationList"
+		},
+		"E4B69B4E0A3A1720003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"CODE_SIGN_ENTITLEMENTS": "of.entitlements",
+				"COPY_PHASE_STRIP": "NO",
+				"ENABLE_TESTABILITY": "YES",
+				"GCC_OPTIMIZATION_LEVEL": "0",
+				"GCC_WARN_UNUSED_VARIABLE": "NO",
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src"
+				],
+				"OTHER_CPLUSPLUSFLAGS": "-D__MACOSX_CORE__"
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Debug"
+		},
+		"E4B69B4F0A3A1720003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"CODE_SIGN_ENTITLEMENTS": "of.entitlements",
+				"COPY_PHASE_STRIP": "YES",
+				"GCC_OPTIMIZATION_LEVEL": "3",
+				"GCC_UNROLL_LOOPS": "YES",
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src"
+				],
+				"OTHER_CPLUSPLUSFLAGS": "-D__MACOSX_CORE__"
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Release"
+		},
+		"E4B69B580A3A1756003C02F2": {
+			"buildActionMask": "2147483647",
+			"files": [
+				"E4B69E200A3A1BDC003C02F2",
+				"E4B69E210A3A1BDC003C02F2",
+				"B4D6C2C4-A4C7-428E-ADD3-2D75CACF0A65"
+			],
+			"isa": "PBXSourcesBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4B69B590A3A1756003C02F2": {
+			"buildActionMask": "2147483647",
+			"files": [
+				"A1FA2C87-5FAC-4A8B-9945-92FB1DFD2CC3",
+				"7013C823-CEE4-4A43-B112-D8D4B3E1CF57",
+				"C2B417C9-5D3C-4685-B4A1-3609CF46C9CD",
+				"431C6753-4E44-4E4C-AD87-D12E699E4128",
+				"5F45A0D9-A1DF-49E1-9E59-EE637385ABA3",
+				"CA479E13-F675-42FB-875D-AFA9493D9CD5"
+			],
+			"isa": "PBXFrameworksBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4B69B5A0A3A1756003C02F2": {
+			"buildConfigurationList": "E4B69B5F0A3A1757003C02F2",
+			"buildPhases": [
+				"E42962A92163ECCD00A6A9E2",
+				"E4B69B580A3A1756003C02F2",
+				"E4B69B590A3A1756003C02F2",
+				"E4C2427710CC5ABF004149E2",
+				"E4A5B60F29BAAAE400C2D356",
+				"19B789C429E5AB4A0082E9B8"
+			],
+			"buildRules": [],
+			"dependencies": [],
+			"isa": "PBXNativeTarget",
+			"name": "example",
+			"productName": "myOFApp",
+			"productReference": "E4B69B5B0A3A1756003C02F2",
+			"productType": "com.apple.product-type.application"
+		},
+		"E4B69B5B0A3A1756003C02F2": {
+			"explicitFileType": "wrapper.application",
+			"includeInIndex": "0",
+			"isa": "PBXFileReference",
+			"path": "exampleDebug.app",
+			"sourceTree": "BUILT_PRODUCTS_DIR"
+		},
+		"E4B69B5F0A3A1757003C02F2": {
+			"buildConfigurations": [
+				"E4B69B600A3A1757003C02F2",
+				"E4B69B610A3A1757003C02F2"
+			],
+			"defaultConfigurationIsVisible": "0",
+			"defaultConfigurationName": "Release",
+			"isa": "XCConfigurationList"
+		},
+		"E4B69B600A3A1757003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"ARCHS": "$(ARCHS_STANDARD)",
+				"COPY_PHASE_STRIP": "NO",
+				"FRAMEWORK_SEARCH_PATHS": "$(inherited)",
+				"GCC_DYNAMIC_NO_PIC": "NO",
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src",
+					"src",
+					"../libs",
+					"../libs/libfreenect2",
+					"../libs/libfreenect2/include",
+					"../libs/libfreenect2/include/libfreenect2",
+					"../libs/libfreenect2/lib",
+					"../libs/libfreenect2/lib/osx",
+					"../libs/libusb",
+					"../libs/libusb/include",
+					"../libs/libusb/include/libusb",
+					"../libs/libusb/include/libusb/os",
+					"../libs/libusb/lib",
+					"../libs/libusb/lib/osx",
+					"../src",
+					"../libs/libfreenect2/include",
+					"../libs/libusb/include"
+				],
+				"LIBRARY_SEARCH_PATHS": "$(inherited)",
+				"OTHER_LDFLAGS": [
+					"$(OF_CORE_LIBS)",
+					"$(OF_CORE_FRAMEWORKS)",
+					"$(LIB_OF_DEBUG)",
+					"../libs/libfreenect2/lib/osx/libfreenect2.a",
+					"../libs/libusb/lib/osx/libusb-1.0-universal.a"
+				]
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Debug"
+		},
+		"E4B69B610A3A1757003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"ARCHS": "$(ARCHS_STANDARD)",
+				"COPY_PHASE_STRIP": "YES",
+				"FRAMEWORK_SEARCH_PATHS": "$(inherited)",
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src",
+					"src",
+					"../libs",
+					"../libs/libfreenect2",
+					"../libs/libfreenect2/include",
+					"../libs/libfreenect2/include/libfreenect2",
+					"../libs/libfreenect2/lib",
+					"../libs/libfreenect2/lib/osx",
+					"../libs/libusb",
+					"../libs/libusb/include",
+					"../libs/libusb/include/libusb",
+					"../libs/libusb/include/libusb/os",
+					"../libs/libusb/lib",
+					"../libs/libusb/lib/osx",
+					"../src",
+					"../libs/libfreenect2/include",
+					"../libs/libusb/include"
+				],
+				"LIBRARY_SEARCH_PATHS": "$(inherited)",
+				"OTHER_LDFLAGS": [
+					"$(OF_CORE_LIBS)",
+					"$(OF_CORE_FRAMEWORKS)",
+					"$(LIB_OF_RELEASE)",
+					"../libs/libfreenect2/lib/osx/libfreenect2.a",
+					"../libs/libusb/lib/osx/libusb-1.0-universal.a"
+				],
+				"baseConfigurationReference": "E4EB6923138AFD0F00A09F29"
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Release"
+		},
+		"E4B69E1C0A3A1BDC003C02F2": {
+			"children": [
+				"E4B69E1D0A3A1BDC003C02F2",
+				"E4B69E1E0A3A1BDC003C02F2",
+				"E4B69E1F0A3A1BDC003C02F2"
+			],
+			"isa": "PBXGroup",
+			"path": "src",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E1D0A3A1BDC003C02F2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "main.cpp",
+			"path": "src/main.cpp",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E1E0A3A1BDC003C02F2": {
+			"explicitFileType": "sourcecode.cpp.cpp",
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"name": "ofApp.cpp",
+			"path": "src/ofApp.cpp",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E1F0A3A1BDC003C02F2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.c.h",
+			"name": "ofApp.h",
+			"path": "src/ofApp.h",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E200A3A1BDC003C02F2": {
+			"fileRef": "E4B69E1D0A3A1BDC003C02F2",
+			"isa": "PBXBuildFile"
+		},
+		"E4B69E210A3A1BDC003C02F2": {
+			"fileRef": "E4B69E1E0A3A1BDC003C02F2",
+			"isa": "PBXBuildFile"
+		},
+		"E4B6FCAD0C3E899E008CF71C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "text.plist.xml",
+			"path": "openFrameworks-Info.plist",
+			"sourceTree": "<group>"
+		},
+		"E4C2427710CC5ABF004149E2": {
+			"buildActionMask": "2147483647",
+			"dstPath": "",
+			"dstSubfolderSpec": "10",
+			"files": [],
+			"isa": "PBXCopyFilesBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4EB6923138AFD0F00A09F29": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "text.xcconfig",
+			"path": "Project.xcconfig",
+			"sourceTree": "<group>"
+		},
+		"E93930AB-F9C3-4DFA-9FF5-EA5AA598D44B": {
+			"children": [
+				"BE5759D4-101F-455A-8F9F-880AAD3DEDB0"
+			],
+			"isa": "PBXGroup",
+			"name": "libfreenect2",
+			"path": "libfreenect2",
+			"sourceTree": "<group>"
+		},
+		"ECE3ABDA-C712-4B35-B1BC-66F4C9905EB7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "wrapper.framework",
+			"name": "OpenGL.framework",
+			"path": "System/Library/Frameworks/OpenGL.framework",
+			"sourceTree": "SDKROOT"
+		},
+		"ED7E7F43-3CBF-4DA0-BD85-80E2B9F783A7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "wrapper.framework",
+			"name": "CoreMedia.framework",
+			"path": "System/Library/Frameworks/CoreMedia.framework",
+			"sourceTree": "SDKROOT"
+		},
+		"F0A5DA7F-55A2-45FF-8DBC-AAE543CAA51D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "windows_usb.h",
+			"sourceTree": "<group>"
+		},
+		"F6A6FBB0-F6E7-44DC-A2A3-27CD4082D0E6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "linux_usbfs.h",
+			"sourceTree": "<group>"
+		},
+		"F9961273-F8EF-4BA4-869E-D4E5D3DB331B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "libfreenect2.hpp",
+			"sourceTree": "<group>"
+		}
+	},
+	"rootObject": "E4B69B4C0A3A1720003C02F2"
+}
